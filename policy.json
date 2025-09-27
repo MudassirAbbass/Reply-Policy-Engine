@@ -1,0 +1,21 @@
+{
+  "languages": [
+    "en",
+    "ur"
+  ],
+  "tones": [
+    "professional",
+    "friendly"
+  ],
+  "max_words": 60,
+  "disallowed": [
+    "guaranteed",
+    "idiot",
+    "shut up"
+  ],
+  "approval_topics": [
+    "refund",
+    "complaint"
+  ],
+  "approval_all": false
+}

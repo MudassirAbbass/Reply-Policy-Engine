@@ -1,0 +1,26 @@
+[
+  {
+    "language": "en",
+    "tone": "professional",
+    "topic": "hours",
+    "draft": "Our office opens at 9 am."
+  },
+  {
+    "language": "en",
+    "tone": "friendly",
+    "topic": "refund",
+    "draft": "Thank you. We will review the refund request."
+  },
+  {
+    "language": "en",
+    "tone": "professional",
+    "topic": "support",
+    "draft": "Your result is guaranteed."
+  },
+  {
+    "language": "ur",
+    "tone": "professional",
+    "topic": "support",
+    "draft": "آپ کا پیغام موصول ہو گیا ہے۔"
+  }
+]
