@@ -1,0 +1,64 @@
+{
+  "metrics": {
+    "Decision": "Review",
+    "Negative votes": "4/5",
+    "Words": 13
+  },
+  "columns": [
+    "Source",
+    "Similar review",
+    "Label",
+    "Cosine"
+  ],
+  "chart": [
+    0.308362657433004,
+    0.2439425374257525,
+    0.2168861628914235,
+    0.20920318170790536,
+    0.2046596011567224
+  ],
+  "rows": [
+    [
+      "amazon_cells",
+      "I bought it for my mother and she had a problem with the battery.",
+      "Negative",
+      0.308
+    ],
+    [
+      "amazon_cells",
+      "I went on Motorola's website and followed all directions, but could not get it to pair again.",
+      "Negative",
+      0.244
+    ],
+    [
+      "amazon_cells",
+      "If you are Razr owner...you must have this!",
+      "Positive",
+      0.217
+    ],
+    [
+      "amazon_cells",
+      "I didn't think that the instructions provided were helpful to me.",
+      "Negative",
+      0.209
+    ],
+    [
+      "amazon_cells",
+      "I have to jiggle the plug to get it to line up right to get decent volume.",
+      "Negative",
+      0.205
+    ]
+  ],
+  "caption": "Nearest labelled examples",
+  "note": "Advisory tone check only. Review sentiment does not measure policy compliance. Use the policy workspace for language, tone and approvals. No messages are sent.",
+  "source": "UCI Sentiment",
+  "model": "MiniLM L6 · int8",
+  "parameter": 0.6,
+  "query": "I am sorry your order arrived late. We can help with a replacement.",
+  "elapsed_ms": 992,
+  "assets": {
+    "model.onnx": "afdb6f1a0e45b715d0bb9b11772f032c399babd23bfc31fed1c170afc848bdb1",
+    "reviews.zip": "afc26626d710899948693e1a61405dce197f57ffa719fa1130d346b4cc095343",
+    "tokenizer.json": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0"
+  }
+}

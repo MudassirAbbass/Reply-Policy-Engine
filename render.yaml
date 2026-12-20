@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: ma-reply-policy-engine
+    runtime: docker
+    plan: free
+    repo: https://github.com/MudassirAbbass/Reply-Policy-Engine
+    branch: main
+    healthCheckPath: /healthz
+    autoDeploy: false
+    envVars:
+      - key: SECURE_COOKIES
+        value: "1"
+      - key: PUBLIC_DEMO
+        value: "1"
